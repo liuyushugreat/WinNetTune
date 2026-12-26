@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.tmp
+
+# 运行时生成的文件（可能包含本机网络信息 / DeepSeek API Key）
+release/
+backup/
+网络动态优化/
+优化日志.md
+历史日志/
+网络优化日志.md
+网络优化日志.json
+策略库.json
+deepseek_config.json
+运行状态.json
+错误日志.txt
+
+# 个人开发日志（仅本地保留）
+WinNetTune开发日志.md
